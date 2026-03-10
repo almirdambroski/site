@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Almir</h1><!-- seção de navegação do site -->
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre min</a></li>
+                <li><a href="#projeto">Projetos</a></li>
+                <li><a href="#contato">Contatos</a></li>
+                <li><a href="https://google.com.br" target="_blank">Google</a></li><!--Bre no aba-->
+            </ul> <!-- Lista não ordena para lista de menu do site -->
+        </nav>
+    </header>
+
+    <section id="sobre">Sobre min</h2>
+        <h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxbsO-DAjxd-XVUQbNwv0AXM6KxYuTdpgzeQ&s" alt="Imagem do site" title="Texto que aparece"></h3>
+        <article>
+            <p>
+                Olá eu sou Almir e sou desenvolvimento web
+            </p>
+        </article>
+        <aside>
+            <h3>Habilidades</h3>
+            <ul>
+                <li>HTML</li>
+                <li>Css</li>
+                <li>JavaScript</li>
+            </ul>
+        </aside>    
+    </section>
+    <section id="projeto">
+        <h2>Projetos</h2>
+        <article>
+            <h3>Portifólio.</h3>
+                <p>
+                    Este foi o primeiro que desenvolvi estudando Front End
+                </p>
+        
+        </article>
+     </section>
+     <footer>
+        <p>Direitos reservado a Almir</p>
+        <section id="contato">
+            <p>Tem um projeto em mente entre em contato.</p>
+            <address>
+                E-mail:<a href="mailto:almir@dambroski.com">almirdambr@gmail.com</a></address></section>br>
+                Telefone: <a href="tel:+55 4799954272">Telefone</a>
+            </address>
+        </section>
+     </footer>
+    
+    
+</body>
+</html>
+
+03.30
